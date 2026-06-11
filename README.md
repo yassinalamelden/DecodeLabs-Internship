@@ -1,21 +1,32 @@
-# DecodeLabs Internship 🚀
-### AI Industrial Training Program | Batch 2026
+# RuleBot — Rule-Based AI Chatbot
 
-## About
-This repository contains all projects completed during 
-my AI internship at DecodeLabs. Each project builds on 
-the last, progressing from rule-based logic all the way 
-to machine learning systems.
+A simple Python chatbot that matches user input against a dictionary of predefined rules and returns the corresponding response.
 
-## Projects
-| # | Project | Status |
-|---|---------|--------|
-| 1 | Rule-Based AI Chatbot | 🔄 In Progress |
-| 2 | Coming soon... | ⏳ Locked |
+## Description
 
-## Tech Stack
-- Python 3
+RuleBot uses dictionary-driven logic to handle conversations. When you type a message, it normalizes your input (lowercase + trim whitespace) and looks it up in a rules table. If no match is found, it replies with a fallback message prompting you to type `help`.
 
-## Intern
-- Batch: 2026
-- Organization: DecodeLabs
+**Supported inputs:**
+
+| Input | Example |
+|-------|---------|
+| Greetings | `hello`, `hi`, `hey` |
+| Identity | `what is your name`, `who are you` |
+| Status | `how are you` |
+| Capabilities | `what can you do`, `help` |
+| Farewell | `bye`, `goodbye` |
+| Exit | `exit`, `quit` |
+
+No external libraries required — pure Python 3.
+
+> Project 1 of the DecodeLabs AI Industrial Training Kit (Batch 2026)
+
+## How to Run
+
+**Prerequisites:** Python 3 installed (no `pip install` needed)
+
+```bash
+python chatbot.py
+```
+
+The chatbot will start immediately. Type any supported phrase and press Enter. To stop, type `exit` or `quit`.
